@@ -1,3 +1,7 @@
+# Build output
+dist/
+cli/target/
+
 # Dependencies
 node_modules/
 npm-debug.log*
