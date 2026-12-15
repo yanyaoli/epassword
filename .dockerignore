@@ -1,0 +1,11 @@
+.git
+.vercel
+.env
+.env.*
+bin/
+dist/
+node_modules/
+cli/
+intro/
+*.exe
+*.log
